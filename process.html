@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<title>服務流程｜曉衛資安 Aubeguard（範例網站）</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&amp;family=Baloo+2:wght@700;800&amp;display=swap">
+<style>
+body{margin:0;background:#FFFAF6}
+a{color:#6C4BD8}a:hover{color:#1F1B4D}
+input,select,textarea,button{font-family:inherit}
+section{scroll-margin-top:130px}
+.hb{transition:transform .18s ease,box-shadow .18s ease,filter .18s ease}
+.hb:hover{transform:translateY(-3px);box-shadow:0 6px 0 #1F1B4D;filter:brightness(1.05)}
+.hb:active{transform:translateY(0);box-shadow:none}
+.soc,.dk{transition:background-color .18s ease,transform .18s ease,color .18s ease}
+.soc:hover{background-color:#FF7A45 !important;transform:scale(1.1)}
+.dk:hover{background-color:#E8467C !important;color:#FFFFFF !important;transform:scale(1.08)}
+.nl{transition:color .18s ease,border-color .18s ease}
+.nl:hover{color:#FFC24B !important;border-bottom-color:#FFC24B !important}
+.fl:hover{color:#FFC24B !important}
+.cardh{transition:transform .2s ease,box-shadow .2s ease}
+.cardh:hover{transform:translateY(-6px);box-shadow:0 10px 0 #1F1B4D}
+.faqb{transition:background-color .18s ease}
+.faqb:hover{background-color:rgba(255,194,75,.28) !important}
+.tm-info{opacity:0;transition:opacity .2s ease;pointer-events:none}
+.tm-card:hover .tm-info,.tm-card:focus-within .tm-info{opacity:1}
+</style>
+<script src="js/dc-lite.js" defer></script>
+</head>
+<body>
+<div id="dc-root"></div>
+<template id="dc-template">
+
+<div style="font-family: 'Noto Sans TC', system-ui, sans-serif; color: #1F1B4D; background: #FFFAF6; min-height: 100vh">
+<div style="position: sticky; top: 0; z-index: 50; box-shadow: 0 2px 14px rgba(31, 27, 77, 0.22)">
+<div role="note" style="background: #FFC24B; color: #1F1B4D; text-align: center; padding: 8px 24px; font-size: 15px; font-weight: 900">本網頁僅為自製範例網頁，非正式官方網站</div>
+<header style="background: #1F1B4D">
+<div style="max-width: 1200px; margin: 0 auto; padding: 8px 24px 0; display: flex; justify-content: flex-end"><nav aria-label="社群連結" style="display: flex; gap: 8px"><a href="#" aria-label="Instagram" title="Instagram" class="soc" style="width: 40px; height: 40px; display: flex; align-items: center; justify-content: center; border-radius: 50%; border: 1.5px solid rgba(255,255,255,0.5); color: #FFFFFF; text-decoration: none"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="0.8" fill="currentColor"></circle></svg></a><a href="#" aria-label="Facebook" title="Facebook" class="soc" style="width: 40px; height: 40px; display: flex; align-items: center; justify-content: center; border-radius: 50%; color: #FFFFFF; text-decoration: none"><img src="images/fb.png" alt="" style="width: 38px; height: 38px; display: block"></a><a href="#" aria-label="YouTube" title="YouTube" class="soc" style="width: 40px; height: 40px; display: flex; align-items: center; justify-content: center; border-radius: 50%; border: 1.5px solid rgba(255,255,255,0.5); color: #FFFFFF; text-decoration: none"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4"></rect><path d="M10 9l5 3-5 3z" fill="currentColor"></path></svg></a><a href="#" aria-label="LINE 官方帳號" title="LINE 官方帳號" class="soc" style="width: 40px; height: 40px; display: flex; align-items: center; justify-content: center; border-radius: 50%; border: 1.5px solid rgba(255,255,255,0.5); color: #FFFFFF; text-decoration: none"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5c0 4.1-4 7.5-9 7.5-1 0-2-.1-2.9-.4L5 21l.8-3.6C4 16 3 13.9 3 11.5 3 7.4 7 4 12 4s9 3.4 9 7.5z"></path></svg></a></nav></div>
+<div style="max-width: 1200px; margin: 0 auto; padding: 6px 24px 14px; display: flex; flex-wrap: wrap; gap: 16px; align-items: center">
+<a href="index.html" style="display: flex; align-items: center; gap: 12px; text-decoration: none; color: #FFFFFF"><svg width="46" height="46" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 4l16 6v12c0 10-7 18-16 22C15 40 8 32 8 22V10z" fill="#FFFFFF" stroke="#1F1B4D" stroke-width="2.5" stroke-linejoin="round"></path><path d="M13 28a11 11 0 0 1 22 0z" fill="#FF7A45"></path><path d="M11 28h26M15 33h18" stroke="#1F1B4D" stroke-width="2.5" stroke-linecap="round"></path><path d="M24 12v4M15 17l2 2.5M33 17l-2 2.5" stroke="#E8467C" stroke-width="2.5" stroke-linecap="round"></path></svg><span style="display: flex; flex-direction: column; line-height: 1.1"><span style="font-size: 22px; font-weight: 900">曉衛資安</span><span style="font-family: 'Baloo 2', sans-serif; font-size: 14px; font-weight: 700; letter-spacing: 2px; color: #FFC24B">AUBEGUARD</span></span></a>
+<nav aria-label="主選單" style="flex: 1 1 auto; display: flex; flex-wrap: wrap; gap: 26px; align-items: center; justify-content: center; font-size: 16px; font-weight: 700"><a class="nl" href="index.html" style="color: #FFFFFF; text-decoration: none; padding: 8px 4px; border-bottom: 3px solid transparent">首頁</a><a class="nl" href="services.html" style="color: #FFFFFF; text-decoration: none; padding: 8px 4px; border-bottom: 3px solid transparent">服務項目</a><a class="nl" href="courses.html" style="color: #FFFFFF; text-decoration: none; padding: 8px 4px; border-bottom: 3px solid transparent">資安課程</a><a class="nl" href="process.html" aria-current="page" style="color: #FFFFFF; text-decoration: none; padding: 8px 4px; border-bottom: 3px solid #FFC24B">服務流程</a><a class="nl" href="about.html" style="color: #FFFFFF; text-decoration: none; padding: 8px 4px; border-bottom: 3px solid transparent">關於我們</a><a class="nl" href="contact.html" style="color: #FFFFFF; text-decoration: none; padding: 8px 4px; border-bottom: 3px solid transparent">聯絡我們</a></nav>
+<a href="contact.html" class="hb" style="background: #FF7A45; color: #1F1B4D; text-decoration: none; padding: 12px 22px; border-radius: 999px; font-weight: 900; border: 2px solid #FF7A45">免費資安諮詢</a>
+</div>
+</header>
+</div>
+<section style="background: #DCEEFF; position: relative; overflow: hidden">
+<div aria-hidden="true" style="position: absolute; left: 50%; bottom: -170px; transform: translateX(-50%); width: 340px; height: 340px; border-radius: 50%; background: #FFC24B; opacity: 0.55"></div>
+<div style="max-width: 900px; margin: 0 auto; padding: 84px 24px 96px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 18px; position: relative">
+<span style="font-family: 'Baloo 2', sans-serif; font-size: 16px; font-weight: 800; letter-spacing: 3px; color: #E8467C">PROCESS</span><h1 style="margin: 0; font-size: 60px; line-height: 1.3; letter-spacing: 0.05em; font-weight: 900; color: #1F1B4D">服務流程</h1><p style="margin: 0; font-size: 19px; line-height: 1.85; color: #4B4770">從第一通電話到最後一次複測，每一步都清楚透明，你隨時知道我們在做什麼。</p>
+</div></section>
+<section aria-labelledby="tl-h" style="max-width: 900px; margin: 0 auto; padding: 88px 24px 48px; display: flex; flex-direction: column; gap: 28px">
+<h2 id="tl-h" style="margin: 0; font-size: 42px; font-weight: 900; line-height: 1.3; color: #1F1B4D">五個步驟</h2><p style="margin: 0; font-size: 18px; line-height: 1.85; color: #4B4770">一般專案從訪談到結案約需 4 到 8 週。每個階段都有固定窗口與你聯繫，進度透明，不會讓你在等待中不知道發生了什麼事。</p><ol style="margin: 0; padding: 0; list-style: none"><li style="display: flex; gap: 24px; align-items: stretch">
+<div style="display: flex; flex-direction: column; align-items: center; flex: none"><span style="width: 64px; height: 64px; border-radius: 50%; background: #FFC24B; border: 3px solid #1F1B4D; display: flex; align-items: center; justify-content: center; font-family: 'Baloo 2', sans-serif; font-size: 28px; font-weight: 800; color: #1F1B4D">1</span><span aria-hidden="true" style="flex: 1; width: 4px; background: #1F1B4D; margin: 6px 0"></span></div>
+<div style="flex: 1; background: #FFFFFF; border: 2px solid #1F1B4D; border-radius: 22px; padding: 24px 28px; margin-bottom: 22px; display: flex; flex-direction: column; gap: 8px"><div style="display: flex; flex-wrap: wrap; gap: 10px; justify-content: space-between; align-items: baseline"><h3 style="margin: 0; font-size: 22px; font-weight: 900; color: #1F1B4D">需求訪談</h3><span style="background: #FFFAF6; border: 2px solid #1F1B4D; border-radius: 999px; padding: 4px 14px; font-size: 14px; font-weight: 700">1–2 天</span></div><p style="margin: 0; font-size: 16px; line-height: 1.85; color: #4B4770">資安顧問會和你的 IT 與業務窗口開一次會，了解系統架構、使用者規模、業務重點，以及你最擔心的風險，再建議最適合的檢測組合。</p></div>
+</li><li style="display: flex; gap: 24px; align-items: stretch">
+<div style="display: flex; flex-direction: column; align-items: center; flex: none"><span style="width: 64px; height: 64px; border-radius: 50%; background: #FF7A45; border: 3px solid #1F1B4D; display: flex; align-items: center; justify-content: center; font-family: 'Baloo 2', sans-serif; font-size: 28px; font-weight: 800; color: #1F1B4D">2</span><span aria-hidden="true" style="flex: 1; width: 4px; background: #1F1B4D; margin: 6px 0"></span></div>
+<div style="flex: 1; background: #FFFFFF; border: 2px solid #1F1B4D; border-radius: 22px; padding: 24px 28px; margin-bottom: 22px; display: flex; flex-direction: column; gap: 8px"><div style="display: flex; flex-wrap: wrap; gap: 10px; justify-content: space-between; align-items: baseline"><h3 style="margin: 0; font-size: 22px; font-weight: 900; color: #1F1B4D">範圍與授權確認</h3><span style="background: #FFFAF6; border: 2px solid #1F1B4D; border-radius: 999px; padding: 4px 14px; font-size: 14px; font-weight: 700">2–3 天</span></div><p style="margin: 0; font-size: 16px; line-height: 1.85; color: #4B4770">雙方確認檢測範圍、時間與方式，簽署保密協議與測試授權書，沒有書面授權絕不動手。</p></div>
+</li><li style="display: flex; gap: 24px; align-items: stretch">
+<div style="display: flex; flex-direction: column; align-items: center; flex: none"><span style="width: 64px; height: 64px; border-radius: 50%; background: #E8467C; border: 3px solid #1F1B4D; display: flex; align-items: center; justify-content: center; font-family: 'Baloo 2', sans-serif; font-size: 28px; font-weight: 800; color: #FFFFFF">3</span><span aria-hidden="true" style="flex: 1; width: 4px; background: #1F1B4D; margin: 6px 0"></span></div>
+<div style="flex: 1; background: #FFFFFF; border: 2px solid #1F1B4D; border-radius: 22px; padding: 24px 28px; margin-bottom: 22px; display: flex; flex-direction: column; gap: 8px"><div style="display: flex; flex-wrap: wrap; gap: 10px; justify-content: space-between; align-items: baseline"><h3 style="margin: 0; font-size: 22px; font-weight: 900; color: #1F1B4D">執行檢測</h3><span style="background: #FFFAF6; border: 2px solid #1F1B4D; border-radius: 999px; padding: 4px 14px; font-size: 14px; font-weight: 700">依服務而定</span></div><p style="margin: 0; font-size: 16px; line-height: 1.85; color: #4B4770">依約定時段進行掃描或測試，並每日回報進度。若發現可能立即造成損害的高風險漏洞，當天就會通知你，不會等到報告完成才說。</p></div>
+</li><li style="display: flex; gap: 24px; align-items: stretch">
+<div style="display: flex; flex-direction: column; align-items: center; flex: none"><span style="width: 64px; height: 64px; border-radius: 50%; background: #6C4BD8; border: 3px solid #1F1B4D; display: flex; align-items: center; justify-content: center; font-family: 'Baloo 2', sans-serif; font-size: 28px; font-weight: 800; color: #FFFFFF">4</span><span aria-hidden="true" style="flex: 1; width: 4px; background: #1F1B4D; margin: 6px 0"></span></div>
+<div style="flex: 1; background: #FFFFFF; border: 2px solid #1F1B4D; border-radius: 22px; padding: 24px 28px; margin-bottom: 22px; display: flex; flex-direction: column; gap: 8px"><div style="display: flex; flex-wrap: wrap; gap: 10px; justify-content: space-between; align-items: baseline"><h3 style="margin: 0; font-size: 22px; font-weight: 900; color: #1F1B4D">報告與說明會</h3><span style="background: #FFFAF6; border: 2px solid #1F1B4D; border-radius: 999px; padding: 4px 14px; font-size: 14px; font-weight: 700">3–5 天</span></div><p style="margin: 0; font-size: 16px; line-height: 1.85; color: #4B4770">交付完整報告，並安排一場說明會：前半段向主管說明整體風險與優先順序，後半段和工程師逐一討論修補方式，現場就能把問題問清楚。</p></div>
+</li><li style="display: flex; gap: 24px; align-items: stretch">
+<div style="display: flex; flex-direction: column; align-items: center; flex: none"><span style="width: 64px; height: 64px; border-radius: 50%; background: #10A396; border: 3px solid #1F1B4D; display: flex; align-items: center; justify-content: center; font-family: 'Baloo 2', sans-serif; font-size: 28px; font-weight: 800; color: #FFFFFF">5</span></div>
+<div style="flex: 1; background: #FFFFFF; border: 2px solid #1F1B4D; border-radius: 22px; padding: 24px 28px; margin-bottom: 22px; display: flex; flex-direction: column; gap: 8px"><div style="display: flex; flex-wrap: wrap; gap: 10px; justify-content: space-between; align-items: baseline"><h3 style="margin: 0; font-size: 22px; font-weight: 900; color: #1F1B4D">修補與複測</h3><span style="background: #FFFAF6; border: 2px solid #1F1B4D; border-radius: 999px; padding: 4px 14px; font-size: 14px; font-weight: 700">約 1 週</span></div><p style="margin: 0; font-size: 16px; line-height: 1.85; color: #4B4770">你完成修補後，我們免費複測一次，確認漏洞真的關上了才結案。</p></div>
+</li></ol>
+</section>
+<section aria-labelledby="faq-h" style="background: #FFFFFF; border-top: 2px solid #1F1B4D; padding: 88px 24px 96px">
+<div style="max-width: 900px; margin: 0 auto; display: flex; flex-direction: column; gap: 24px">
+<div style="display: flex; flex-direction: column; gap: 10px; align-items: center; text-align: center"><span style="font-family: 'Baloo 2', sans-serif; font-size: 16px; font-weight: 800; letter-spacing: 3px; color: #10A396">FAQ</span><h2 id="faq-h" style="margin: 0; font-size: 42px; font-weight: 900; line-height: 1.3; color: #1F1B4D">常見問題</h2></div>
+<div role="group" aria-label="問題分類" style="display: flex; flex-wrap: wrap; gap: 10px; justify-content: center">
+<sc-for list="{{ faqTabs }}" as="t" hint-placeholder-count="4"><button type="button" class="hb" onClick="{{ t.pick }}" aria-pressed="{{ t.pressed }}" style="{{ t.style }}">{{ t.label }}</button></sc-for>
+</div>
+<div style="display: flex; flex-direction: column; gap: 12px">
+<sc-for list="{{ faqs }}" as="q" hint-placeholder-count="5">
+<div style="border: 2px solid #1F1B4D; border-radius: 18px; overflow: hidden; background: {{ q.bg }}">
+<button type="button" class="faqb" onClick="{{ q.toggle }}" aria-expanded="{{ q.expanded }}" style="width: 100%; min-height: 60px; padding: 16px 22px; border: none; background: transparent; display: flex; justify-content: space-between; align-items: center; gap: 16px; text-align: left; font-size: 17px; font-weight: 900; color: #1F1B4D; cursor: pointer"><span>{{ q.q }}</span><span aria-hidden="true" style="font-family: 'Baloo 2', sans-serif; font-size: 26px; font-weight: 800">{{ q.sign }}</span></button>
+<sc-if value="{{ q.open }}" hint-placeholder-val="{{ false }}"><p style="margin: 0; padding: 0 22px 20px; font-size: 16px; line-height: 1.85; color: #4B4770">{{ q.a }}</p></sc-if>
+</div>
+</sc-for>
+</div>
+</div></section>
+<div aria-hidden="true" style="display: flex; flex-direction: column"><span style="height: 8px; background: #FFC24B"></span><span style="height: 8px; background: #FF7A45"></span><span style="height: 8px; background: #E8467C"></span><span style="height: 8px; background: #6C4BD8"></span></div><footer style="background: #1F1B4D; color: #E3E0F5; padding: 48px 24px 36px">
+<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 32px; justify-content: space-between">
+<div style="flex: 1 1 320px; display: flex; flex-direction: column; gap: 12px"><div style="display: flex; align-items: center; gap: 12px"><svg width="46" height="46" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 4l16 6v12c0 10-7 18-16 22C15 40 8 32 8 22V10z" fill="#FFFFFF" stroke="#1F1B4D" stroke-width="2.5" stroke-linejoin="round"></path><path d="M13 28a11 11 0 0 1 22 0z" fill="#FF7A45"></path><path d="M11 28h26M15 33h18" stroke="#1F1B4D" stroke-width="2.5" stroke-linecap="round"></path><path d="M24 12v4M15 17l2 2.5M33 17l-2 2.5" stroke="#E8467C" stroke-width="2.5" stroke-linecap="round"></path></svg><span style="font-size: 22px; font-weight: 900; color: #FFFFFF">曉衛資安 Aubeguard</span></div><p style="margin: 0; font-size: 15px; line-height: 1.8">在駭客醒來之前，先看見弱點。<br>弱點掃描 · 滲透測試 · 源碼掃描 · 資安課程<br>以攻擊者的思維，守護企業的每一個黎明。</p></div>
+<div style="display: flex; flex-direction: column; gap: 10px; font-size: 15px; font-weight: 700"><a href="index.html" class="fl" style="color: #FFFFFF; text-decoration: none">首頁</a><a href="services.html" class="fl" style="color: #FFFFFF; text-decoration: none">服務項目</a><a href="courses.html" class="fl" style="color: #FFFFFF; text-decoration: none">資安課程</a><a href="process.html" class="fl" style="color: #FFFFFF; text-decoration: none">服務流程</a><a href="about.html" class="fl" style="color: #FFFFFF; text-decoration: none">關於我們</a><a href="contact.html" class="fl" style="color: #FFFFFF; text-decoration: none">聯絡我們</a></div>
+<div style="display: flex; flex-direction: column; gap: 8px; font-size: 15px"><span>地址：台北市忠孝東路十段 168 號 8 樓</span><span>電話：<a href="tel:0212345678" style="color: #FFC24B">02-12345678</a></span><span>Email：<a href="mailto:hello@aubeguard.XXX" style="color: #FFC24B">hello@aubeguard.XXX</a></span></div>
+</div>
+<div style="max-width: 1200px; margin: 0 auto; margin-top: 28px; padding-top: 20px; border-top: 1px solid rgba(255,255,255,0.18); display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; font-size: 14px"><span>© 2026 曉衛資安股份有限公司 Aubeguard</span><span style="display: flex; gap: 18px"><a href="#" style="color: #FFFFFF">隱私權政策</a><a href="#" style="color: #FFFFFF">負責任揭露政策</a></span></div>
+</footer>
+<div aria-label="快速連結" style="position: fixed; right: 20px; bottom: 20px; z-index: 60; display: flex; flex-direction: column; align-items: flex-end; gap: 10px">
+<a href="mailto:hello@aubeguard.XXX" aria-label="寄信給我們" title="寄信給我們" class="dk" style="width: 52px; height: 52px; border-radius: 50%; background: #1F1B4D; color: #FFFFFF; display: flex; align-items: center; justify-content: center; text-decoration: none; box-shadow: 0 4px 14px rgba(31, 27, 77, 0.3); border: 2px solid #FFFFFF"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="M3 7l9 6 9-6"></path></svg></a>
+<a href="#" aria-label="Instagram" title="Instagram" class="dk" style="width: 52px; height: 52px; border-radius: 50%; background: #1F1B4D; color: #FFFFFF; display: flex; align-items: center; justify-content: center; text-decoration: none; box-shadow: 0 4px 14px rgba(31, 27, 77, 0.3); border: 2px solid #FFFFFF"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="0.8" fill="currentColor"></circle></svg></a>
+<a href="#" aria-label="Facebook" title="Facebook" class="dk" style="width: 52px; height: 52px; border-radius: 50%; background: #1F1B4D; color: #FFFFFF; display: flex; align-items: center; justify-content: center; text-decoration: none; box-shadow: 0 4px 14px rgba(31, 27, 77, 0.3); border: 2px solid #FFFFFF"><img src="images/fb.png" alt="" style="width: 30px; height: 30px; display: block"></a>
+<a href="#" aria-label="YouTube" title="YouTube" class="dk" style="width: 52px; height: 52px; border-radius: 50%; background: #1F1B4D; color: #FFFFFF; display: flex; align-items: center; justify-content: center; text-decoration: none; box-shadow: 0 4px 14px rgba(31, 27, 77, 0.3); border: 2px solid #FFFFFF"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4"></rect><path d="M10 9l5 3-5 3z" fill="currentColor"></path></svg></a>
+<a href="#" aria-label="LINE 官方帳號" title="LINE 官方帳號" class="dk" style="width: 52px; height: 52px; border-radius: 50%; background: #1F1B4D; color: #FFFFFF; display: flex; align-items: center; justify-content: center; text-decoration: none; box-shadow: 0 4px 14px rgba(31, 27, 77, 0.3); border: 2px solid #FFFFFF"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5c0 4.1-4 7.5-9 7.5-1 0-2-.1-2.9-.4L5 21l.8-3.6C4 16 3 13.9 3 11.5 3 7.4 7 4 12 4s9 3.4 9 7.5z"></path></svg></a>
+<sc-if value="{{ showTop }}" hint-placeholder-val="{{ false }}">
+<button type="button" class="dk" onClick="{{ toTop }}" aria-label="回到最上方" title="回到最上方" style="width: 52px; height: 52px; border-radius: 50%; background: #1F1B4D; color: #FFFFFF; display: flex; align-items: center; justify-content: center; text-decoration: none; box-shadow: 0 4px 14px rgba(31, 27, 77, 0.3); border: 2px solid #FFFFFF; background: #FFC24B; color: #1F1B4D; border-color: #1F1B4D; cursor: pointer"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"></path></svg></button>
+</sc-if>
+</div>
+</div>
+</template>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+constructor(props) {
+super(props);
+this.state = Object.assign({ showTop: false }, { faq: 'all', open: 0 });
+this.onScroll = () => { const t = (window.scrollY || document.documentElement.scrollTop || 0) > 200; if (t !== this.state.showTop) this.setState({ showTop: t }); };
+}
+componentDidMount() { window.addEventListener('scroll', this.onScroll, { passive: true }); this.onScroll(); }
+componentWillUnmount() { window.removeEventListener('scroll', this.onScroll); }
+tabs(items, cur, key, dark) {
+return items.map(([id, label]) => {
+const on = cur === id;
+return { label, pressed: on ? 'true' : 'false', pick: () => this.setState({ [key]: id }),
+style: 'min-height: 46px; padding: 0 22px; border-radius: 999px; font-size: 16px; font-weight: 900; cursor: pointer; border: 2px solid #1F1B4D; background: ' + (on ? '#1F1B4D' : '#FFFFFF') + '; color: ' + (on ? '#FFFFFF' : '#1F1B4D') };
+});
+}
+
+renderVals() {
+const Q = [
+['general','弱點掃描和滲透測試差在哪裡？','弱點掃描是用工具大範圍檢查已知漏洞，像健康檢查；滲透測試是工程師實際模擬攻擊，驗證漏洞能不能被利用，像請專家實際測試門鎖。兩者常搭配使用。'],
+['general','我們公司規模不大，也需要做嗎？','需要。中小企業常因為資源有限而成為攻擊目標。我們有適合中小企業的基本方案，可以先從對外網站的弱點掃描開始。'],
+['test','測試會不會影響系統正常運作？','我們會事先和你約定測試時段與方式，避開營業尖峰，並避免使用可能造成服務中斷的手法。若需要測試正式環境，會先在測試環境驗證。'],
+['test','一定要給你們原始碼嗎？','只有源碼掃描需要。弱點掃描和滲透測試可以在不提供原始碼的情況下進行（黑箱測試），也可依需求提供部分資訊做灰箱測試。'],
+['test','發現嚴重漏洞時會怎麼處理？','若在測試中發現可能立即造成損害的高風險漏洞，我們會當天以電話與 Email 通知窗口，不會等到報告完成才告知。'],
+['report','報告大概長什麼樣子？','報告分成兩部分：給主管看的風險摘要（用圖表說明整體風險等級），以及給工程師看的技術細節，包含重現步驟、截圖與修補建議。'],
+['report','修補完之後還能再請你們確認嗎？','可以。每個專案都含一次免費複測，確認修補有效後才結案。之後若需要額外複測，可另外報價。'],
+['price','費用怎麼計算？','依檢測類型、目標數量（網站、主機、App 數）與測試深度計算。填寫聯絡表單後，顧問會提供免費評估與正式報價。'],
+['price','可以簽年度合約嗎？','可以。年度合約包含每季弱點掃描、一次年度滲透測試與資安諮詢時數，費用比單次委託更划算。']
+];
+const BG = { general: '#FFF4EC', test: '#FFF0F5', report: '#F4F0FE', price: '#EEF7FF' };
+const cat = this.state.faq, open = this.state.open;
+const V = {
+faqTabs: this.tabs([['all','全部'],['general','一般問題'],['test','測試執行'],['report','報告與複測'],['price','費用與合約']], cat, 'faq'),
+faqs: Q.map((q, i) => ({ i, c: q[0], q: q[1], a: q[2] })).filter(q => cat === 'all' || q.c === cat).map(q => ({ q: q.q, a: q.a, bg: BG[q.c], open: open === q.i, expanded: open === q.i ? 'true' : 'false', sign: open === q.i ? '−' : '+', toggle: () => this.setState({ open: open === q.i ? -1 : q.i }) }))
+};
+return Object.assign({ showTop: this.state.showTop, toTop: () => window.scrollTo({ top: 0, behavior: 'smooth' }) }, typeof V !== 'undefined' ? V : {});
+}
+}
+</script>
+</body>
+</html>

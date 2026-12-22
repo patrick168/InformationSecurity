@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<title>服務項目｜曉衛資安 Aubeguard（範例網站）</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&amp;family=Baloo+2:wght@700;800&amp;display=swap">
+<style>
+body{margin:0;background:#FFFAF6}
+a{color:#6C4BD8}a:hover{color:#1F1B4D}
+input,select,textarea,button{font-family:inherit}
+section{scroll-margin-top:130px}
+.hb{transition:transform .18s ease,box-shadow .18s ease,filter .18s ease}
+.hb:hover{transform:translateY(-3px);box-shadow:0 6px 0 #1F1B4D;filter:brightness(1.05)}
+.hb:active{transform:translateY(0);box-shadow:none}
+.soc,.dk{transition:background-color .18s ease,transform .18s ease,color .18s ease}
+.soc:hover{background-color:#FF7A45 !important;transform:scale(1.1)}
+.dk:hover{background-color:#E8467C !important;color:#FFFFFF !important;transform:scale(1.08)}
+.nl{transition:color .18s ease,border-color .18s ease}
+.nl:hover{color:#FFC24B !important;border-bottom-color:#FFC24B !important}
+.fl:hover{color:#FFC24B !important}
+.cardh{transition:transform .2s ease,box-shadow .2s ease}
+.cardh:hover{transform:translateY(-6px);box-shadow:0 10px 0 #1F1B4D}
+.faqb{transition:background-color .18s ease}
+.faqb:hover{background-color:rgba(255,194,75,.28) !important}
+.tm-info{opacity:0;transition:opacity .2s ease;pointer-events:none}
+.tm-card:hover .tm-info,.tm-card:focus-within .tm-info{opacity:1}
+</style>
+<script src="js/dc-lite.js" defer></script>
+</head>
+<body>
+<div id="dc-root"></div>
+<template id="dc-template">
+
+<div style="font-family: 'Noto Sans TC', system-ui, sans-serif; color: #1F1B4D; background: #FFFAF6; min-height: 100vh">
+<div style="position: sticky; top: 0; z-index: 50; box-shadow: 0 2px 14px rgba(31, 27, 77, 0.22)">
+<div role="note" style="background: #FFC24B; color: #1F1B4D; text-align: center; padding: 8px 24px; font-size: 15px; font-weight: 900">本網頁僅為自製範例網頁，非正式官方網站</div>
+<header style="background: #1F1B4D">
+<div style="max-width: 1200px; margin: 0 auto; padding: 8px 24px 0; display: flex; justify-content: flex-end"><nav aria-label="社群連結" style="display: flex; gap: 8px"><a href="#" aria-label="Instagram" title="Instagram" class="soc" style="width: 40px; height: 40px; display: flex; align-items: center; justify-content: center; border-radius: 50%; border: 1.5px solid rgba(255,255,255,0.5); color: #FFFFFF; text-decoration: none"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="0.8" fill="currentColor"></circle></svg></a><a href="#" aria-label="Facebook" title="Facebook" class="soc" style="width: 40px; height: 40px; display: flex; align-items: center; justify-content: center; border-radius: 50%; color: #FFFFFF; text-decoration: none"><img src="images/fb.png" alt="" style="width: 38px; height: 38px; display: block"></a><a href="#" aria-label="YouTube" title="YouTube" class="soc" style="width: 40px; height: 40px; display: flex; align-items: center; justify-content: center; border-radius: 50%; border: 1.5px solid rgba(255,255,255,0.5); color: #FFFFFF; text-decoration: none"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4"></rect><path d="M10 9l5 3-5 3z" fill="currentColor"></path></svg></a><a href="#" aria-label="LINE 官方帳號" title="LINE 官方帳號" class="soc" style="width: 40px; height: 40px; display: flex; align-items: center; justify-content: center; border-radius: 50%; border: 1.5px solid rgba(255,255,255,0.5); color: #FFFFFF; text-decoration: none"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5c0 4.1-4 7.5-9 7.5-1 0-2-.1-2.9-.4L5 21l.8-3.6C4 16 3 13.9 3 11.5 3 7.4 7 4 12 4s9 3.4 9 7.5z"></path></svg></a></nav></div>
+<div style="max-width: 1200px; margin: 0 auto; padding: 6px 24px 14px; display: flex; flex-wrap: wrap; gap: 16px; align-items: center">
+<a href="index.html" style="display: flex; align-items: center; gap: 12px; text-decoration: none; color: #FFFFFF"><svg width="46" height="46" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 4l16 6v12c0 10-7 18-16 22C15 40 8 32 8 22V10z" fill="#FFFFFF" stroke="#1F1B4D" stroke-width="2.5" stroke-linejoin="round"></path><path d="M13 28a11 11 0 0 1 22 0z" fill="#FF7A45"></path><path d="M11 28h26M15 33h18" stroke="#1F1B4D" stroke-width="2.5" stroke-linecap="round"></path><path d="M24 12v4M15 17l2 2.5M33 17l-2 2.5" stroke="#E8467C" stroke-width="2.5" stroke-linecap="round"></path></svg><span style="display: flex; flex-direction: column; line-height: 1.1"><span style="font-size: 22px; font-weight: 900">曉衛資安</span><span style="font-family: 'Baloo 2', sans-serif; font-size: 14px; font-weight: 700; letter-spacing: 2px; color: #FFC24B">AUBEGUARD</span></span></a>
+<nav aria-label="主選單" style="flex: 1 1 auto; display: flex; flex-wrap: wrap; gap: 26px; align-items: center; justify-content: center; font-size: 16px; font-weight: 700"><a class="nl" href="index.html" style="color: #FFFFFF; text-decoration: none; padding: 8px 4px; border-bottom: 3px solid transparent">首頁</a><a class="nl" href="services.html" aria-current="page" style="color: #FFFFFF; text-decoration: none; padding: 8px 4px; border-bottom: 3px solid #FFC24B">服務項目</a><a class="nl" href="courses.html" style="color: #FFFFFF; text-decoration: none; padding: 8px 4px; border-bottom: 3px solid transparent">資安課程</a><a class="nl" href="process.html" style="color: #FFFFFF; text-decoration: none; padding: 8px 4px; border-bottom: 3px solid transparent">服務流程</a><a class="nl" href="about.html" style="color: #FFFFFF; text-decoration: none; padding: 8px 4px; border-bottom: 3px solid transparent">關於我們</a><a class="nl" href="contact.html" style="color: #FFFFFF; text-decoration: none; padding: 8px 4px; border-bottom: 3px solid transparent">聯絡我們</a></nav>
+<a href="contact.html" class="hb" style="background: #FF7A45; color: #1F1B4D; text-decoration: none; padding: 12px 22px; border-radius: 999px; font-weight: 900; border: 2px solid #FF7A45">免費資安諮詢</a>
+</div>
+</header>
+</div>
+<section style="background: #FFE4D4; position: relative; overflow: hidden">
+<div aria-hidden="true" style="position: absolute; left: 50%; bottom: -170px; transform: translateX(-50%); width: 340px; height: 340px; border-radius: 50%; background: #FFC24B; opacity: 0.55"></div>
+<div style="max-width: 900px; margin: 0 auto; padding: 84px 24px 96px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 18px; position: relative">
+<span style="font-family: 'Baloo 2', sans-serif; font-size: 16px; font-weight: 800; letter-spacing: 3px; color: #E8467C">SERVICES</span><h1 style="margin: 0; font-size: 60px; line-height: 1.3; letter-spacing: 0.05em; font-weight: 900; color: #1F1B4D">服務項目</h1><p style="margin: 0; font-size: 19px; line-height: 1.85; color: #4B4770">三種檢測，各自解決不同階段的資安風險。點選下方分類，看每項服務的細節。</p>
+</div></section>
+<section aria-labelledby="sv-h" style="max-width: 1200px; margin: 0 auto; padding: 80px 24px; display: flex; flex-direction: column; gap: 28px">
+<h2 id="sv-h" style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)">服務詳細內容</h2>
+<div role="group" aria-label="服務分類" style="display: flex; flex-wrap: wrap; gap: 12px; justify-content: center">
+<sc-for list="{{ svcTabs }}" as="t" hint-placeholder-count="3"><button type="button" class="hb" onClick="{{ t.pick }}" aria-pressed="{{ t.pressed }}" style="{{ t.style }}">{{ t.label }}</button></sc-for>
+</div>
+<div style="background: #FFFFFF; border: 2px solid #1F1B4D; border-radius: 32px; overflow: hidden">
+<div style="background: {{ s.color }}; padding: 36px 40px; display: flex; flex-direction: column; gap: 10px">
+<span style="font-family: 'Baloo 2', sans-serif; font-size: 16px; font-weight: 800; letter-spacing: 2px; color: #1F1B4D">{{ s.en }}</span>
+<h3 style="margin: 0; font-size: 40px; font-weight: 900; color: #1F1B4D">{{ s.name }}</h3>
+<p style="margin: 0; font-size: 18px; line-height: 1.8; color: #1F1B4D; max-width: 46em">{{ s.intro }}</p>
+</div>
+<div style="padding: 36px 40px; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 32px">
+<div style="display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 20px; font-weight: 900; color: #1F1B4D">適合誰</h3><ul style="margin: 0; padding-left: 22px; font-size: 16px; line-height: 1.9; color: #4B4770"><sc-for list="{{ s.who }}" as="x" hint-placeholder-count="3"><li>{{ x }}</li></sc-for></ul></div>
+<div style="display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 20px; font-weight: 900; color: #1F1B4D">檢測範圍</h3><ul style="margin: 0; padding-left: 22px; font-size: 16px; line-height: 1.9; color: #4B4770"><sc-for list="{{ s.scope }}" as="x" hint-placeholder-count="4"><li>{{ x }}</li></sc-for></ul></div>
+<div style="display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 20px; font-weight: 900; color: #1F1B4D">交付成果</h3><ul style="margin: 0; padding-left: 22px; font-size: 16px; line-height: 1.9; color: #4B4770"><sc-for list="{{ s.deliver }}" as="x" hint-placeholder-count="3"><li>{{ x }}</li></sc-for></ul></div>
+<div style="display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 20px; font-weight: 900; color: #1F1B4D">常見發現</h3><ul style="margin: 0; padding-left: 22px; font-size: 16px; line-height: 1.9; color: #4B4770"><sc-for list="{{ s.found }}" as="x" hint-placeholder-count="3"><li>{{ x }}</li></sc-for></ul></div>
+<div style="display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 20px; font-weight: 900; color: #1F1B4D">參考標準與費用</h3><div style="display: flex; flex-wrap: wrap; gap: 8px"><sc-for list="{{ s.std }}" as="x" hint-placeholder-count="3"><span style="background: #FFFAF6; border: 2px solid #1F1B4D; border-radius: 10px; padding: 6px 12px; font-size: 14px; font-weight: 700">{{ x }}</span></sc-for></div><p style="margin: 6px 0 0; font-size: 15px; color: #4B4770">一般執行時間：<b style="color: #1F1B4D">{{ s.time }}</b></p><p style="margin: 0; font-size: 15px; color: #4B4770">參考費用：<b style="color: #1F1B4D">{{ s.price }}</b></p></div>
+</div>
+</div>
+</section>
+<section aria-labelledby="cmp-h" style="max-width: 1200px; margin: 0 auto; padding: 0 24px 96px; display: flex; flex-direction: column; gap: 24px">
+<div style="display: flex; flex-direction: column; gap: 10px; align-items: center; text-align: center"><span style="font-family: 'Baloo 2', sans-serif; font-size: 16px; font-weight: 800; letter-spacing: 3px; color: #6C4BD8">COMPARE</span><h2 id="cmp-h" style="margin: 0; font-size: 42px; font-weight: 900; line-height: 1.3; color: #1F1B4D">三種服務怎麼選？</h2></div>
+<div style="background: #FFFFFF; border: 2px solid #1F1B4D; border-radius: 24px; overflow-x: auto">
+<table style="width: 100%; min-width: 720px; border-collapse: collapse; font-size: 16px">
+<thead><tr style="text-align: left"><th scope="col" style="padding: 18px 20px; background: #FFFAF6">比較項目</th><th scope="col" style="padding: 18px 20px; background: #FFE4D4">弱點掃描</th><th scope="col" style="padding: 18px 20px; background: #FFD6E2">滲透測試</th><th scope="col" style="padding: 18px 20px; background: #E7DFFB">源碼掃描</th></tr></thead>
+<tbody>
+<tr style="border-top: 1px solid #DDD6F0"><th scope="row" style="padding: 16px 20px; text-align: left">檢測方式</th><td style="padding: 16px 20px; color: #4B4770">工具自動化掃描＋人工驗證</td><td style="padding: 16px 20px; color: #4B4770">工程師手動模擬攻擊</td><td style="padding: 16px 20px; color: #4B4770">靜態分析工具＋人工審查</td></tr>
+<tr style="border-top: 1px solid #DDD6F0"><th scope="row" style="padding: 16px 20px; text-align: left">找出的問題</th><td style="padding: 16px 20px; color: #4B4770">已知漏洞、過期版本、錯誤設定</td><td style="padding: 16px 20px; color: #4B4770">可被串連利用的攻擊路徑</td><td style="padding: 16px 20px; color: #4B4770">程式邏輯與寫法上的缺陷</td></tr>
+<tr style="border-top: 1px solid #DDD6F0"><th scope="row" style="padding: 16px 20px; text-align: left">建議頻率</th><td style="padding: 16px 20px; color: #4B4770">每季或每月</td><td style="padding: 16px 20px; color: #4B4770">每年或重大改版後</td><td style="padding: 16px 20px; color: #4B4770">每次上線前</td></tr>
+<tr style="border-top: 1px solid #DDD6F0"><th scope="row" style="padding: 16px 20px; text-align: left">需要提供</th><td style="padding: 16px 20px; color: #4B4770">IP 或網址清單</td><td style="padding: 16px 20px; color: #4B4770">測試範圍、測試帳號</td><td style="padding: 16px 20px; color: #4B4770">原始碼存取權限</td></tr>
+<tr style="border-top: 1px solid #DDD6F0"><th scope="row" style="padding: 16px 20px; text-align: left">參考費用</th><td style="padding: 16px 20px; color: #1F1B4D; font-weight: 900">NT$35,000 起</td><td style="padding: 16px 20px; color: #1F1B4D; font-weight: 900">NT$150,000 起</td><td style="padding: 16px 20px; color: #1F1B4D; font-weight: 900">NT$80,000 起</td></tr>
+</tbody></table></div>
+<p style="margin: 0; font-size: 15px; line-height: 1.8; color: #4B4770; text-align: center">以上為單一系統的參考起價（未稅），實際費用依目標數量與測試深度而定。<br>年度合約（每季弱點掃描＋年度滲透測試＋20 小時資安諮詢）每年 NT$380,000 起。</p>
+<div style="display: flex; justify-content: center"><a href="contact.html" class="hb" style="background: #FF7A45; color: #1F1B4D; border: 2px solid #1F1B4D; text-decoration: none; padding: 15px 30px; border-radius: 999px; font-size: 17px; font-weight: 900; display: inline-flex; align-items: center; gap: 8px">取得正式報價</a></div>
+</section>
+<div aria-hidden="true" style="display: flex; flex-direction: column"><span style="height: 8px; background: #FFC24B"></span><span style="height: 8px; background: #FF7A45"></span><span style="height: 8px; background: #E8467C"></span><span style="height: 8px; background: #6C4BD8"></span></div><footer style="background: #1F1B4D; color: #E3E0F5; padding: 48px 24px 36px">
+<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 32px; justify-content: space-between">
+<div style="flex: 1 1 320px; display: flex; flex-direction: column; gap: 12px"><div style="display: flex; align-items: center; gap: 12px"><svg width="46" height="46" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 4l16 6v12c0 10-7 18-16 22C15 40 8 32 8 22V10z" fill="#FFFFFF" stroke="#1F1B4D" stroke-width="2.5" stroke-linejoin="round"></path><path d="M13 28a11 11 0 0 1 22 0z" fill="#FF7A45"></path><path d="M11 28h26M15 33h18" stroke="#1F1B4D" stroke-width="2.5" stroke-linecap="round"></path><path d="M24 12v4M15 17l2 2.5M33 17l-2 2.5" stroke="#E8467C" stroke-width="2.5" stroke-linecap="round"></path></svg><span style="font-size: 22px; font-weight: 900; color: #FFFFFF">曉衛資安 Aubeguard</span></div><p style="margin: 0; font-size: 15px; line-height: 1.8">在駭客醒來之前，先看見弱點。<br>弱點掃描 · 滲透測試 · 源碼掃描 · 資安課程<br>以攻擊者的思維，守護企業的每一個黎明。</p></div>
+<div style="display: flex; flex-direction: column; gap: 10px; font-size: 15px; font-weight: 700"><a href="index.html" class="fl" style="color: #FFFFFF; text-decoration: none">首頁</a><a href="services.html" class="fl" style="color: #FFFFFF; text-decoration: none">服務項目</a><a href="courses.html" class="fl" style="color: #FFFFFF; text-decoration: none">資安課程</a><a href="process.html" class="fl" style="color: #FFFFFF; text-decoration: none">服務流程</a><a href="about.html" class="fl" style="color: #FFFFFF; text-decoration: none">關於我們</a><a href="contact.html" class="fl" style="color: #FFFFFF; text-decoration: none">聯絡我們</a></div>
+<div style="display: flex; flex-direction: column; gap: 8px; font-size: 15px"><span>地址：台北市忠孝東路十段 168 號 8 樓</span><span>電話：<a href="tel:0212345678" style="color: #FFC24B">02-12345678</a></span><span>Email：<a href="mailto:hello@aubeguard.XXX" style="color: #FFC24B">hello@aubeguard.XXX</a></span></div>
+</div>
+<div style="max-width: 1200px; margin: 0 auto; margin-top: 28px; padding-top: 20px; border-top: 1px solid rgba(255,255,255,0.18); display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; font-size: 14px"><span>© 2026 曉衛資安股份有限公司 Aubeguard</span><span style="display: flex; gap: 18px"><a href="#" style="color: #FFFFFF">隱私權政策</a><a href="#" style="color: #FFFFFF">負責任揭露政策</a></span></div>
+</footer>
+<div aria-label="快速連結" style="position: fixed; right: 20px; bottom: 20px; z-index: 60; display: flex; flex-direction: column; align-items: flex-end; gap: 10px">
+<a href="mailto:hello@aubeguard.XXX" aria-label="寄信給我們" title="寄信給我們" class="dk" style="width: 52px; height: 52px; border-radius: 50%; background: #1F1B4D; color: #FFFFFF; display: flex; align-items: center; justify-content: center; text-decoration: none; box-shadow: 0 4px 14px rgba(31, 27, 77, 0.3); border: 2px solid #FFFFFF"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="M3 7l9 6 9-6"></path></svg></a>
+<a href="#" aria-label="Instagram" title="Instagram" class="dk" style="width: 52px; height: 52px; border-radius: 50%; background: #1F1B4D; color: #FFFFFF; display: flex; align-items: center; justify-content: center; text-decoration: none; box-shadow: 0 4px 14px rgba(31, 27, 77, 0.3); border: 2px solid #FFFFFF"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="0.8" fill="currentColor"></circle></svg></a>
+<a href="#" aria-label="Facebook" title="Facebook" class="dk" style="width: 52px; height: 52px; border-radius: 50%; background: #1F1B4D; color: #FFFFFF; display: flex; align-items: center; justify-content: center; text-decoration: none; box-shadow: 0 4px 14px rgba(31, 27, 77, 0.3); border: 2px solid #FFFFFF"><img src="images/fb.png" alt="" style="width: 30px; height: 30px; display: block"></a>
+<a href="#" aria-label="YouTube" title="YouTube" class="dk" style="width: 52px; height: 52px; border-radius: 50%; background: #1F1B4D; color: #FFFFFF; display: flex; align-items: center; justify-content: center; text-decoration: none; box-shadow: 0 4px 14px rgba(31, 27, 77, 0.3); border: 2px solid #FFFFFF"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4"></rect><path d="M10 9l5 3-5 3z" fill="currentColor"></path></svg></a>
+<a href="#" aria-label="LINE 官方帳號" title="LINE 官方帳號" class="dk" style="width: 52px; height: 52px; border-radius: 50%; background: #1F1B4D; color: #FFFFFF; display: flex; align-items: center; justify-content: center; text-decoration: none; box-shadow: 0 4px 14px rgba(31, 27, 77, 0.3); border: 2px solid #FFFFFF"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5c0 4.1-4 7.5-9 7.5-1 0-2-.1-2.9-.4L5 21l.8-3.6C4 16 3 13.9 3 11.5 3 7.4 7 4 12 4s9 3.4 9 7.5z"></path></svg></a>
+<sc-if value="{{ showTop }}" hint-placeholder-val="{{ false }}">
+<button type="button" class="dk" onClick="{{ toTop }}" aria-label="回到最上方" title="回到最上方" style="width: 52px; height: 52px; border-radius: 50%; background: #1F1B4D; color: #FFFFFF; display: flex; align-items: center; justify-content: center; text-decoration: none; box-shadow: 0 4px 14px rgba(31, 27, 77, 0.3); border: 2px solid #FFFFFF; background: #FFC24B; color: #1F1B4D; border-color: #1F1B4D; cursor: pointer"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"></path></svg></button>
+</sc-if>
+</div>
+</div>
+</template>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+constructor(props) {
+super(props);
+this.state = Object.assign({ showTop: false }, { svc: 'scan' });
+this.onScroll = () => { const t = (window.scrollY || document.documentElement.scrollTop || 0) > 200; if (t !== this.state.showTop) this.setState({ showTop: t }); };
+}
+componentDidMount() { window.addEventListener('scroll', this.onScroll, { passive: true }); this.onScroll(); }
+componentWillUnmount() { window.removeEventListener('scroll', this.onScroll); }
+tabs(items, cur, key, dark) {
+return items.map(([id, label]) => {
+const on = cur === id;
+return { label, pressed: on ? 'true' : 'false', pick: () => this.setState({ [key]: id }),
+style: 'min-height: 46px; padding: 0 22px; border-radius: 999px; font-size: 16px; font-weight: 900; cursor: pointer; border: 2px solid #1F1B4D; background: ' + (on ? '#1F1B4D' : '#FFFFFF') + '; color: ' + (on ? '#FFFFFF' : '#1F1B4D') };
+});
+}
+
+renderVals() {
+const S = {
+scan: { name: '弱點掃描', en: 'VULNERABILITY SCANNING', color: '#FFE4D4', time: '3–5 個工作天',
+intro: '就像定期健康檢查。我們用專業掃描工具檢查你的主機、網站和網路設備，再由工程師人工確認，排除誤報，只留下真正需要處理的風險。',
+who: ['第一次做資安檢測的企業', '需要定期檢查、符合法規要求的單位', '主機與網站數量多、想先掌握全貌的團隊'],
+scope: ['對外網站與 API', '伺服器作業系統與服務', '網路設備與防火牆設定', '內部網段（需現場或 VPN）'],
+deliver: ['依 CVSS 分數排序的弱點清單', '每個弱點的影響說明與修補建議', '修補後一次免費複測'],
+std: ['CVSS', 'CVE', 'OWASP Top 10'], price: 'NT$35,000 起（未稅）', found: ['系統或套件版本過舊，存在公開漏洞', '管理介面直接暴露在網路上', 'SSL/TLS 設定不安全或憑證過期'] },
+pentest: { name: '滲透測試', en: 'PENETRATION TESTING', color: '#FFD6E2', time: '2–4 週',
+intro: '掃描工具只能找到「門沒鎖」，滲透測試則會實際試著「推開門走進去」。我們的工程師模擬真實駭客，驗證弱點能否被串連利用，以及攻擊者最遠能走到哪裡。',
+who: ['即將上線或剛完成大改版的系統', '處理金流、個資等敏感資料的服務', '想驗證既有防護是否真的有效的企業'],
+scope: ['網站與 Web 應用程式', '行動 App（iOS / Android）', '內網滲透與權限提升', '社交工程演練（可選）'],
+deliver: ['給主管的風險摘要與攻擊路徑圖', '給工程師的完整重現步驟', '報告說明會與修補諮詢', '修補後一次免費複測'],
+std: ['OWASP WSTG', 'OWASP MASVS', 'PTES', 'MITRE ATT&CK'], price: 'NT$150,000 起（未稅）', found: ['可越權查看其他使用者資料', '登入機制可被暴力破解或繞過', '多個中低風險弱點串連成高風險攻擊路徑'] },
+code: { name: '源碼掃描', en: 'SOURCE CODE REVIEW', color: '#E7DFFB', time: '1–3 週（依程式規模）',
+intro: '最便宜的修補，發生在程式上線之前。我們用靜態分析工具搭配人工審查，逐行檢查原始碼，在漏洞變成事故前就把它找出來。',
+who: ['自行開發系統的軟體團隊', '委外開發、需要驗收程式品質的企業', '導入 DevSecOps、想把檢測放進 CI/CD 的團隊'],
+scope: ['注入攻擊（SQL、命令、XSS）', '身分驗證與權限控管缺陷', '敏感資料與金鑰外洩', '不安全的第三方套件'],
+deliver: ['標示到檔案與行號的問題清單', '安全寫法範例與修正建議', '開發團隊安全程式設計說明會'],
+std: ['CWE Top 25', 'OWASP ASVS', 'OWASP Top 10'], price: 'NT$80,000 起（未稅）', found: ['SQL 字串直接拼接使用者輸入', '金鑰或密碼寫死在程式碼中', '使用含已知漏洞的第三方套件'] }
+};
+const cur = this.state.svc;
+const V = { svcTabs: this.tabs([['scan','弱點掃描'],['pentest','滲透測試'],['code','源碼掃描']], cur, 'svc'), s: S[cur] };
+return Object.assign({ showTop: this.state.showTop, toTop: () => window.scrollTo({ top: 0, behavior: 'smooth' }) }, typeof V !== 'undefined' ? V : {});
+}
+}
+</script>
+</body>
+</html>
